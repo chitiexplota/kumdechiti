@@ -422,7 +422,7 @@ const IMG = {
    ========================================================= */
 const CONFIG = {
   subtitle:  "It's not really my birthday",
-  date:      "Jueves, 12 de noviembre de 2026",
+  date:      "Sábado, 12 de diciembre de 2026",
   time:      "De 12 a 19 h",
   place:     "Sagrada Família 4, 2n 2a",
 
@@ -447,7 +447,7 @@ const CONFIG = {
 
   // Google Apps Script web app URL (script.google.com/.../exec) of a NEW spreadsheet.
   // If empty, answers stay only in each guest's browser.
-  formEndpoint: "",
+  formEndpoint: "https://script.google.com/macros/s/AKfycbxfphOyvbWDo4_icu-VnbZVRqCa4MHsuj_tizN6wAYWRT9VuReBYHVWkhNzYyUdpXUY2Q/exec",
 
   backgroundSpinSeconds: 60
 };
@@ -675,7 +675,7 @@ async function send(payload){
 // ---------- The form ----------
 const panel = $("#rsvp");
 function thanksMessage(d){
-  if (d.attending === "Voy") return `Nos vemos el jueves, ${d.name}.`;
+  if (d.attending === "Voy") return `Nos vemos el sábado, ${d.name}.`;
   if (d.attending === "Quizá") return `Gracias, ${d.name}. Avísanos cuando lo sepas.`;
   return `Gracias por avisar, ${d.name}.`;
 }
